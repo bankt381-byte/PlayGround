@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/><link rel="icon" href="/favicon.svg"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/><title>Vice Horizon</title>
+<meta charset="UTF-8"/><link rel="icon" href="./assets/favicon-BekBrVA5.svg"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/><title>Vice Horizon</title>
 <style>
 *{box-sizing:border-box}html,body,#game{width:100%;height:100%;margin:0;overflow:hidden;background:#5c8fab;font-family:Arial,Helvetica,sans-serif;touch-action:none}canvas{display:block}
 #hud{position:absolute;inset:0;pointer-events:none;color:white;text-shadow:0 2px 3px #000}#top{display:flex;justify-content:space-between;padding:18px 22px}.brand{font-style:italic;font-weight:900;font-size:20px;letter-spacing:-1px}.brand b{color:#ffb7dc}.money{font-size:28px;font-weight:900;color:#72ff9d}.wanted{margin-top:7px;font-size:22px;color:#ffea73}
@@ -11,9 +11,9 @@
 #start{position:absolute;inset:0;background:linear-gradient(135deg,#f6a5cf 0%,#6c76ba 55%,#202a57 100%);display:flex;align-items:center;justify-content:center;z-index:20}.panel{text-align:center;color:white;text-shadow:0 3px 12px #0008}.logo{font-size:64px;line-height:.75;font-style:italic;font-weight:1000;transform:rotate(-5deg)}.logo span{display:block;color:#ffcc70}.tag{margin:24px 0;font-weight:bold;letter-spacing:5px;font-size:12px}.play{pointer-events:auto;border:0;border-radius:30px;padding:15px 38px;background:#ffdc6a;color:#18213e;font-weight:900;font-size:16px;cursor:pointer}.hint{margin-top:18px;font-size:11px;opacity:.8}
 .touch{display:none;position:absolute;inset:0;pointer-events:none}.touch button{pointer-events:auto;position:absolute;border:1px solid #ffffff55;background:#10172b77;color:#fff;border-radius:50%;width:62px;height:62px;font-size:18px}.left{left:18px;bottom:35px}.right{left:94px;bottom:35px}.up{left:56px;bottom:98px}.down{left:56px;bottom:5px}.action{right:22px;bottom:38px}.brake{right:96px;bottom:38px}@media(pointer:coarse),(max-width:700px){.touch{display:block}#mission{top:62px;right:8px;width:210px}#map{width:110px;height:110px}.brand{font-size:16px}.money{font-size:22px}.speednum{font-size:30px}#speed{right:18px;bottom:112px}.logo{font-size:46px}}
 </style>
+  <script type="module" crossorigin src="./assets/index-CnmpDjG6.js"></script>
 </head><body>
 <div id="game"></div><div id="hud"><div id="top"><div><div class="brand">VICE <b>HORIZON</b></div><div class="wanted">★☆☆☆☆</div></div><div class="money" id="money">$000250</div></div><div id="mission"><div class="eyebrow">NEXT JOB</div><div class="mission-title">Neon Delivery</div><div class="mission-desc">Take the sport car to the marina.</div></div><div id="objective">M · Mission</div><div id="map"><div class="mapinner"><i class="road r1"></i><i class="road r2"></i></div><div id="playerdot"></div><b class="north">N</b></div><div id="crosshair"></div><div id="speed"><div class="speednum" id="speednum">0</div><div class="unit">KM/H</div></div></div>
 <div id="start"><div class="panel"><div class="logo">VICE <span>HORIZON</span></div><div class="tag">SUNSET STATE</div><button class="play" id="play">ENTER THE CITY</button><div class="hint">WASD · SHIFT · E · M</div></div></div>
 <div class="touch"><button class="left" data-key="a">◀</button><button class="right" data-key="d">▶</button><button class="up" data-key="w">▲</button><button class="down" data-key="s">▼</button><button class="action" data-key="e">E</button><button class="brake" data-key=" ">■</button></div>
-<script type="module" src="/src.js"></script>
 </body></html>
