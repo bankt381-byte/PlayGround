@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#10131c" />
+  <title>Neon Coast — Open City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310131c'/%3E%3Cpath d='M12 12h40l-8 40H12z' fill='%23d8ff72'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='20' font-weight='700' fill='%2310131c'%3ENC%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game"><canvas id="scene"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Neon Coast home"><span class="brand-mark">NC</span><span>NEON<span class="brand-light">COAST</span></span></a>
+      <div class="location"><span class="live-dot"></span><span id="district">SUNSET HARBOR</span><i> / </i><span id="clock">19:42</span></div>
+      <div class="top-actions"><button class="icon-btn" id="soundBtn" title="Toggle sound">♫</button><button class="icon-btn" id="helpBtn" title="Controls">?</button><button class="avatar" id="adminBtn" title="Developer panel">A</button></div>
+    </header>
+    <section class="mission-card glass">
+      <div class="eyebrow"><span class="eyebrow-line"></span> AVAILABLE CONTRACT</div>
+      <h1 id="missionTitle">Harbor <em>Dash</em></h1>
+      <p id="missionText">Pick up the package and deliver it before time runs out.</p>
+      <div class="mission-bottom"><span class="reward"><b id="missionReward">+$450</b> payout</span><button id="missionBtn" class="small-btn">ACCEPT <span>↗</span></button></div>
+      <div class="mission-progress" id="missionProgress"><span></span></div>
+    </section>
+    <section class="status-panel glass">
+      <div class="cash-label">WALLET <span>↗</span></div><div class="cash-value">$<span id="cash">1,250</span></div>
+      <div class="status-row"><span>REP</span><div class="rep-track"><i id="repBar"></i></div><b id="rep">12</b></div>
+      <div class="heat-row"><span>HEAT</span><div id="stars" class="stars">☆☆☆☆☆</div></div>
+    </section>
+    <div class="objective" id="objective"><span class="objective-icon">⌖</span><span><b>MISSION START</b><small>Accept a contract to get moving</small></span><span class="objective-distance" id="objectiveDistance">--</span></div>
+    <div class="toast" id="toast"></div>
+    <div class="prompt glass" id="prompt"></div>
+    <div class="crosshair" id="crosshair"><i></i><b></b></div>
+    <div class="speedometer glass" id="speedometer"><div class="speed-number"><b id="speed">00</b><small>KM/H</small></div><div class="speed-arc"><span></span></div><div class="gear">D<span> • </span><b id="gear">1</b></div></div>
+    <div class="weapon-chip glass" id="weaponChip"><span class="weapon-icon">⌁</span><span><b id="weaponName">Sidearm</b><small id="ammo">∞</small></span><kbd>1</kbd></div>
+    <div class="minimap-frame glass"><canvas id="minimap" width="180" height="180"></canvas><div class="map-label">NEON COAST <span>↗</span></div></div>
+    <div class="controls-hint" id="controlsHint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>DRIVE / MOVE</span><kbd>E</kbd><span>ENTER</span><kbd>SPACE</kbd><span>HANDBRAKE</span></div>
+    <div class="mobile-controls" id="mobileControls"><div class="touch-pad"><button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div></div><div class="touch-actions"><button id="touchUse">ENTER</button><button id="touchFire">FIRE</button></div></div>
+    <div class="overlay" id="modalOverlay"><section class="modal glass" id="modal"></section></div>
+    <div class="admin-panel glass" id="adminPanel"><div class="admin-head"><div><span class="eyebrow">CREATOR TOOLS</span><h2>City <em>Control</em></h2></div><button id="closeAdmin" class="icon-btn">×</button></div><p class="admin-note">Local prototype controls only. Production admin access must be verified server-side.</p><div class="admin-stats"><div><small>PLAYERS ONLINE</small><b>01</b></div><div><small>SESSION PLAYS</small><b>128</b></div><div><small>EST. CREATOR REV.</small><b>$0.00</b></div></div><label class="admin-field">GIVE PLAYER CASH <span><input id="adminCash" type="number" value="500" min="1" max="10000"><button id="grantCash">GRANT</button></span></label><div class="admin-buttons"><button id="clearHeat">CLEAR WANTED</button><button id="resetGame">RESET SAVE</button></div><p class="admin-foot">Real payouts are not enabled. Add a compliant platform payment / creator program, server-side purchase validation, and age-appropriate monetization before launch.</p></section>
+    <div class="boot" id="boot"><div class="boot-logo">NC<span> / OPEN CITY</span></div><div class="boot-bar"><i></i></div><small>BUILDING YOUR CITY</small></div>
+    <footer class="footer"><span>© 2026 NEON COAST ROLEPLAY</span><span>AN ORIGINAL OPEN-CITY PROTOTYPE</span></footer>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
